@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Application Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Loan Application — Demo</h1>
+        <p class="tag">DEMO ONLY — NOT A REAL LOAN SERVICE</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Loan Form -->
+        <section class="card">
+            <h2>Apply for Demo Loan</h2>
+            <form id="loanForm" onsubmit="return false;">
+                
+                <label>Full Name</label>
+                <input id="name" type="text" placeholder="Enter full name">
+
+                <label>Loan Amount (₦)</label>
+                <input id="amount" type="number" placeholder="50000">
+
+                <div class="row">
+                    <div>
+                        <label>Term (Months)</label>
+                        <select id="term">
+                            <option value="6">6</option>
+                            <option value="12" selected>12</option>
+                            <option value="24">24</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Interest Rate (%)</label>
+                        <input id="rate" type="number" value="18">
+                    </div>
+                </div>
+
+                <button class="btn" id="calcBtn">Calculate Payment</button>
+                <p id="result" class="result"></p>
+
+                <button class="btn-outline" id="submitBtn">Submit Demo Application</button>
+            </form>
+        </section>
+
+        <!-- Summary -->
+        <aside class="card">
+            <h3>Loan Summary</h3>
+            <p id="summary">Fill out the form to see your loan calculation.</p>
+        </aside>
+
+    </main>
+
+    <footer>
+        Loan Demo by Sithole © 2025
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
